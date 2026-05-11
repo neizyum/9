@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8">
+  <title>calc LL</title>
+  <!-- подключаем стили -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- добавляем элементы -->
+<div class="container">
+    <!-- контейнер калькулятора -->
+    <fieldset id="container">
+      <!-- общая форма -->
+      <form name="calculator">
+
+        <!-- элемент дисплея калькулятора -->
+        <input id="display" type="text" name="display" readonly>
+
+        <!-- кнопки верхнего ряда -->
+        <!-- кнопка с цифрой 7 -->
+        <input class="button digits" type="button" value="7" onclick="addDisp('7')"">
+        <!-- кнопка с цифрой 8 -->
+        <input class="button digits" type="button" value="8" onclick="addDisp('8')"">
+        <!-- кнопка с цифрой 9 -->
+        <input class="button digits" type="button" value="9" onclick="addDisp('9')"">
+        <!-- кнопка сложения -->
+        <input class="button mathButtons" type="button" value="+" onclick="addDisp('+')">
+        <br />
+        <!-- кнопки среднего ряда -->
+        <!-- кнопка с цифрой 4 -->
+        <input class="button digits" type="button" value="4" onclick="addDisp('4')"">
+        <!-- кнопка с цифрой 5 -->
+        <input class="button digits" type="button" value="5" onclick="addDisp('5')"">
+        <!-- кнопка с цифрой 6 -->
+        <input class="button digits" type="button" value="6" onclick="addDisp('6')"">
+        <!-- кнопка вычитания -->
+        <input class="button mathButtons" type="button" value="-" onclick="addDisp('-')">
+        <br />
+        <!-- кнопки нижнего ряда -->
+        <!-- кнопка с цифрой 1 -->
+        <input class="button digits" type="button" value="1" onclick="addDisp('1')"">
+        <!-- кнопка с цифрой 2 -->
+        <input class="button digits" type="button" value="2" onclick="addDisp('2')"">
+        <!-- кнопка с цифрой 3 -->
+        <input class="button digits" type="button" value="3" onclick="addDisp('3')"">
+        <!-- кнопка умножения -->
+        <input class="button mathButtons" type="button" value="x" onclick="addDisp('x')">
+        <br />
+        <!-- кнопки подвала -->
+        <!-- кнопка сброса -->
+        <input id="clearButton" class="button" type="button" value="C" onclick="clearD()">
+        <!-- кнопка с цифрой 0 -->
+        <input class="button digits" type="button" value="0" onclick="addDisp('0')">
+        <!-- кнопка математического оператора «равно» -->
+        <input class="button mathButtons" type="button" value="=" onclick="calculate()">
+        <!-- кнопка деления / -->
+        <input class="button mathButtons" type="button" value="/" onclick="addDisp('/')">
+      </form>
+    </fieldset>
+</div>
+<script src="jaba.js"></script>
+</body>
+</html>
